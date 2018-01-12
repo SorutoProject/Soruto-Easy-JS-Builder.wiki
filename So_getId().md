@@ -2,6 +2,7 @@
 So_getId() 関数はdocument.getElementById()と同じ働きをする関数です。  
 ## 引数
 So_getId(id)  
+
 id:取得したい要素のid
 ## 用法  
     <script>
