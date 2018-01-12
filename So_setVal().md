@@ -2,6 +2,7 @@
 So_setVal() 関数は指定されたidを持つ要素のvalue属性の値を指定されたものに変更します
 ## 引数
 So_setVal(id,string)  
+
 id:value属性を変更したい要素のid  
 string:適用するvalue属性の値
 ## 用法  
