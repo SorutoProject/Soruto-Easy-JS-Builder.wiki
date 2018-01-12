@@ -1,2 +1,2 @@
-[トップに戻る](https://github.com/SorutoProject/Soruto-Easy-JS-Builder/wiki)  
+[トップに戻る](Top)　[関数一覧](関数一覧)
 (C)2018 Soruto Project.  
