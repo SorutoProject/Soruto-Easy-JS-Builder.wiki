@@ -1,5 +1,5 @@
 # So_sub() 関数  
-So_al() 関数はdocument.(name).submit()と同じ働きをする関数です。  
+So_sub() 関数はdocument.(name).submit()と同じ働きをする関数です。  
 ## 引数
 So_sub(name)  
 
