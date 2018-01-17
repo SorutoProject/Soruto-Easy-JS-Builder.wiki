@@ -9,3 +9,5 @@ id:フォーカスを当てたい要素のid
     So_foc("st");//stというidを持つ要素にフォーカスを当てる
     </script>
     <input type="text" id="st" value="Hello World">
+## 使用可能なバージョン
+Ver.0.1 beta 以降
