@@ -10,3 +10,6 @@ id:value属性の値を取得したい要素のid
     alert(val);//Hello World がアラートされる
     </script>
     <input type="text" value="Hello World" id="st">
+
+## 使用可能なバージョン
+Ver.0.1 beta 以降
