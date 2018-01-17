@@ -11,3 +11,6 @@ name:submitしたいformのname属性の値
     <form name="send" action="http://example.com/test.php" method="get">
     名前:<input type="text" name="uname">
     </form>
+
+## 使用可能なバージョン
+Ver.0.1 beta 以降
