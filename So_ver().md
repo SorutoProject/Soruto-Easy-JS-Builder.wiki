@@ -7,4 +7,4 @@ So_ver() 関数はSoruto EJBバージョン(例:0.1.1 beta)を文字列として
 `So_al(So_ver());//バージョン番号をアラート`
 
 ## 使用可能なバージョン
-Ver.0.1 beta 以降
+Ver.0.1.1 beta 以降
