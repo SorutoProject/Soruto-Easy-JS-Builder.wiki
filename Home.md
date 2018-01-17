@@ -12,7 +12,8 @@
 
 ***
 **※注意:本Wikiの用法では、  
-'<script src="soruto_ejb-min.js"></script>'  
-といった、Soruto EJBライブラリを読み込むタグは、省略しています。引用時はご注意ください。**
+`<script src="soruto_ejb-min.js"></script>`  
+といった、Soruto EJBライブラリを読み込むタグは、省略しています。  
+引用時はご注意ください。**
 ***
 (C)2018 [Soruto Project](../../)
