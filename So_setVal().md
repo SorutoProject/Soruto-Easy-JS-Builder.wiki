@@ -10,3 +10,6 @@ string:適用するvalue属性の値
     So_setVal("st","Hello World!!");//id="st"を持つ要素のvalue属性を変更
     </script>
     <input type="text" id="st" value="Nothing!">
+
+## 使用可能なバージョン
+Ver.0.1 beta 以降
