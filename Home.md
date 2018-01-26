@@ -1,5 +1,5 @@
 ## Soruto Easy JS Builder ヘルプWiki
-
+![画像の説明](https://raw.githubusercontent.com/SorutoProject/Soruto-Easy-JS-Builder/master/img/SorutoEJBLogo.png)  
 このWikiではSoruto EJBの関数の使用方法を調べられます。
 
 ***
